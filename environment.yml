@@ -1,0 +1,39 @@
+# Conda environment for python_notes
+#   Create: conda env create -f environment.yml
+#   Update: conda env update -f environment.yml --prune
+
+name: python-notes
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+
+  # Core Python libs
+  - numpy
+  - pandas
+  - polars
+  - pyarrow # polars <-> pandas conversion; Arrow-backed strings in pandas 3
+  - scipy
+  - scikit-learn
+
+  # Dimensionality reduction (import name: umap)
+  - umap-learn
+
+  # Optimization
+  - cvxpy
+
+  # Visualization
+  - matplotlib
+  - seaborn
+
+  # CLI / utils
+  - ipython
+  - tqdm
+
+  # Jupyter kernel
+  - ipykernel
+
+  # pip
+  - pip
